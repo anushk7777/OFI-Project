@@ -263,8 +263,8 @@ const Dashboard: React.FC<DashboardProps> = ({ activeView }) => {
   };
 
   const renderOverview = () => (
-    <div className="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 gap-6">
-        <div className="lg:col-span-2 2xl:col-span-3 bg-white p-6 rounded-lg shadow-md">
+    <div className="space-y-6">
+        <div className="bg-white p-6 rounded-lg shadow-md">
             <h3 className="text-xl font-semibold text-gray-700 mb-4">Performance Over Time</h3>
             <ResponsiveContainer width="100%" height={300}>
                 <LineChart data={monthlyData}>
@@ -308,7 +308,7 @@ const Dashboard: React.FC<DashboardProps> = ({ activeView }) => {
               </ResponsiveContainer>
         </div>
 
-        <div className="lg:col-span-2 2xl:col-span-2 bg-white p-6 rounded-lg shadow-md">
+        <div className="bg-white p-6 rounded-lg shadow-md">
             <h3 className="text-xl font-semibold text-gray-700 mb-4">Recent Orders</h3>
             <div className="overflow-x-auto max-h-96">
                 <table className="w-full text-sm text-left text-gray-500">
@@ -433,7 +433,7 @@ const Dashboard: React.FC<DashboardProps> = ({ activeView }) => {
   );
 
   const renderCosts = () => (
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+    <div className="space-y-6">
         <div className="bg-white p-6 rounded-lg shadow-md">
           <h3 className="text-xl font-semibold text-gray-700 mb-4">Cost Breakdown</h3>
           <ResponsiveContainer width="100%" height={300}>
