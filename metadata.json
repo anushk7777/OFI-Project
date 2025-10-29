@@ -1,0 +1,5 @@
+{
+  "name": "Logistics Data Analytics Dashboard",
+  "description": "An interactive web application for logistics data analytics. It provides insights into orders, delivery performance, fleet management, and cost breakdowns through various visualizations and interactive filters.",
+  "requestFramePermissions": []
+}
